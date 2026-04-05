@@ -34,11 +34,18 @@ A premium showcase of our state-of-the-art facilities and transformation stories
 
 This project is built using modern web technologies to ensure speed, scalability, and visual excellence:
 
-- **Framework**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS 4.0](https://tailwindcss.com/)
-- **Animations**: [Motion](https://motion.dev/) (Framer Motion)
-- **Icons**: [Lucide React](https://lucide.dev/) & [MUI Icons](https://mui.com/)
-- **Components**: Radix UI, Recharts, Embla Carousel
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,vite,tailwind,framer,materialui&theme=dark" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Radix_UI-161616?style=for-the-badge&logo=radix-ui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lucide-000000?style=for-the-badge&logo=lucide-react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Recharts-22b5bf?style=for-the-badge&logo=recharts&logoColor=white" />
+  <img src="https://img.shields.io/badge/Embla_Carousel-EA4C89?style=for-the-badge&logo=embla-carousel&logoColor=white" />
+</div>
 
 ---
 
